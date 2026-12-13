@@ -31,12 +31,13 @@ To include other C# files in your script, you can use the `#:include` directive.
 
 ## Reactor Apps
 
-Microsoft UI Reactor is a C#-first MVU wrapper over real WinUI 3 controls that eliminates XAML boilerplate.
+Microsoft UI Reactor is a C#-first MVU wrapper over real WinUI 3 controls that eliminates XAML boilerplate, allowing developers to write UI code in a more concise and expressive manner.
 
-The purpose of Reactor is to provide a more C#-friendly way to build WinUI 3 applications, allowing developers to write UI code in a more concise and expressive manner.
+Reactor Apps can be combined with C# scripting to create interactive and dynamic applications without the need for extensive boilerplate code or a full project setup. 
 
 Reactor apps are built using the `dotnet run` command, similar to other C# scripts. However, since Reactor apps are WinUI 3 applications, you need to specify your CPU architecture when running them.
-Run it from your terminal (specifying your CPU architecture is required for WinUI):
+
+Run it from your terminal as follows:
 
 ```powershell
 dotnet run MiniApp.cs -a x64
